@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- No maximum-scale: people must be able to zoom. iOS zooming into text fields on focus is
+         stopped instead by 16px text in fields on touch screens (see index.css). -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="touch-callout" content="none" />
+    <title>Privacy Policy | Papa Radio</title>
+    <meta name="description" content="What Papa Radio collects, why, and the choices you have.">
+    <meta name="author" content="Papa Radio" />
+    <link rel="canonical" href="https://paparadio.online/privacy" />
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="apple-touch-icon" href="/pwa-icon.png" />
+    <meta name="theme-color" content="#121212" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <!-- No translucent status bar: on iOS 26 it makes the system blur the top of the page and
+         shortens the viewport (WebKit 317153, 301108). The opaque header supplies the bar colour. -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Papa Radio" />
+
+    
+    
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://paparadio.online/og-image.png">
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://paparadio.online/privacy" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@paparadio" />
+    <meta name="twitter:image" content="https://paparadio.online/og-image.png">
+    
+  
+  
+  
+  
+  
+  
+  
+
+  <!--
+    Google AdSense — Publisher ID for Papa Radio.
+    The matching <meta name="google-adsense-account"> tag is required for
+    AdSense site verification.
+  -->
+  <!-- Station data and resized station logos are needed for the first screen. -->
+  <link rel="preload" href="/data/popular-stations.json" as="fetch" crossorigin="anonymous">
+  <link rel="preconnect" href="https://de1.api.radio-browser.info" crossorigin>
+  <link rel="preconnect" href="https://wsrv.nl">
+  <meta name="google-adsense-account" content="ca-pub-1346690221264781">
+  <!-- The AdSense script itself is added after the page is idle (src/lib/loadAdSense.ts). -->
+  
+  
+  
+  
+  
+  
+  
+  
+  <meta property="og:title" content="Privacy Policy | Papa Radio">
+  <meta name="twitter:title" content="Privacy Policy | Papa Radio">
+  <meta property="og:description" content="What Papa Radio collects, why, and the choices you have.">
+  <meta name="twitter:description" content="What Papa Radio collects, why, and the choices you have.">
+  <!-- Who we are, for search engines: tells Papa Radio at paparadio.online apart from other "Papa Radio" names. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://paparadio.online/#organization",
+        "name": "Papa Radio",
+        "alternateName": ["Paparadio", "paparadio.online", "Papa TV"],
+        "url": "https://paparadio.online/",
+        "logo": "https://paparadio.online/images/papa-radio-logo.png"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://paparadio.online/#website",
+        "name": "Papa Radio",
+        "alternateName": "paparadio.online",
+        "url": "https://paparadio.online/",
+        "publisher": { "@id": "https://paparadio.online/#organization" },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://paparadio.online/search?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "WebApplication",
+        "name": "Papa Radio",
+        "url": "https://paparadio.online/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires a modern web browser",
+        "description": "Free live radio from around the world and Papa TV, live kids TV channels. Works in the browser, installs as an app, with Drive mode and a TV mode for smart TVs.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@id": "https://paparadio.online/#organization" }
+      }
+    ]
+  }
+  </script>
+  <script type="module" crossorigin src="/assets/index-DkyEkN3p.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-DCwCj1fm.css">
+</head>
+
+  <body>
+    <div id="root"></div>
+    
+    <!-- Service Worker Registration -->
+    <script>
+      const isPreviewOrDevHost = ['localhost', '127.0.0.1'].includes(window.location.hostname);
+
+      if ('serviceWorker' in navigator && !isPreviewOrDevHost) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then((registration) => {
+              console.log('SW registered: ', registration);
+            })
+            .catch((registrationError) => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      } else if ('serviceWorker' in navigator && isPreviewOrDevHost) {
+        navigator.serviceWorker.getRegistrations()
+          .then((registrations) => Promise.all(registrations.map((registration) => registration.unregister())))
+          .then(() => caches?.keys?.())
+          .then((cacheNames) => Promise.all((cacheNames || []).map((cacheName) => caches.delete(cacheName))))
+          .catch(() => {});
+      }
+    </script>
+  </body>
+</html>

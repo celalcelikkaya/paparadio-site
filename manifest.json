@@ -1,0 +1,59 @@
+{
+  "name": "Papa Radio - Global Radio Station Finder",
+  "short_name": "Papa Radio",
+  "description": "Discover and listen to radio stations from around the world",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "orientation": "portrait-primary",
+"icons": [
+    {
+      "src": "/pwa-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/pwa-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["music", "entertainment"],
+  "lang": "en",
+  "screenshots": [
+    {
+      "src": "/screenshot-wide-2026.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Papa Radio main interface"
+    },
+    {
+      "src": "/screenshot-narrow-2026.png",
+      "sizes": "640x1136",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Papa Radio mobile interface"
+    }
+  ],
+"shortcuts": [
+    {
+      "name": "Popular Stations",
+      "short_name": "Popular",
+      "description": "Browse popular radio stations",
+      "url": "/?tab=popular",
+      "icons": [{ "src": "/pwa-icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Drive Mode",
+      "short_name": "Drive",
+      "description": "Open drive-friendly interface",
+      "url": "/?mode=drive",
+      "icons": [{ "src": "/pwa-icon-192.png", "sizes": "192x192" }]
+    }
+  ],
+  "prefer_related_applications": false
+}
