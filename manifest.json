@@ -2,7 +2,7 @@
   "id": "/",
   "name": "Papa Radio: Live Radio and Kids TV",
   "short_name": "Papa Radio",
-  "description": "Free live radio from every country, plus free live kids TV channels. No sign-up. Turn your phone sideways for a TV screen, or use Drive Mode in the car.",
+  "description": "Free live radio from every country, plus free live kids TV channels. Turn your phone sideways for a TV screen, or use Drive Mode in the car.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
