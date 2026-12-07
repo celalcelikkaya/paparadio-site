@@ -79,6 +79,9 @@ self.addEventListener('fetch', event => {
   // Skip chrome-extension and other non-http(s) requests
   if (!url.protocol.startsWith('http')) return;
   
+  // App downloads go straight to the network: never cache a whole APK.
+  if (url.pathname.endsWith('.apk')) return;
+
   // Skip API calls and external resources - always go to network
   if (url.hostname !== self.location.hostname) return;
   
