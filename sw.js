@@ -1,6 +1,6 @@
 // Service Worker for Papa Radio PWA
 // Version is used to trigger updates - increment this when deploying changes
-const CACHE_VERSION = 'v4';
+const CACHE_VERSION = 'v5';
 const CACHE_NAME = `papa-radio-${CACHE_VERSION}`;
 
 const isPreviewOrDevHost = ['localhost', '127.0.0.1'].includes(self.location.hostname);
@@ -69,75 +69,93 @@ self.addEventListener('activate', event => {
   );
 });
 
-// Fetch event - Network first strategy for HTML/JS/CSS, cache fallback for assets
+// The app opens from the device, like an installed app: pages and their code come from the
+// cache at once, and the network only refreshes that copy in the background for the next
+// launch. Waiting for the network on every launch kept slow connections on the launch screen,
+// and a dropped request fell back to an old build that then reloaded itself.
+
+const isAppFile = url => url.pathname.startsWith('/assets/');
+// One cached copy per page address; the query (?app=tv, ?station=...) does not change the page.
+const pageKey = url => new Request(url.origin + url.pathname);
+
+/** Caches a page and the code and styles it starts with, so the next launch needs no network. */
+async function refreshPage(url) {
+  const response = await fetch(url.origin + url.pathname, { cache: 'no-cache', credentials: 'same-origin' });
+  if (!response.ok || !(response.headers.get('content-type') || '').includes('text/html')) return response;
+  const cache = await caches.open(CACHE_NAME);
+  const html = await response.clone().text();
+  const files = [...new Set(html.match(/\/assets\/[^"'\s)]+\.(?:js|css)/g) || [])];
+  await Promise.all(files.map(async file => {
+    if (await cache.match(file)) return;
+    try {
+      const res = await fetch(file);
+      if (res.ok) await cache.put(file, res);
+    } catch (e) {
+      // Fetched on demand next time.
+    }
+  }));
+  await cache.put(pageKey(url), response.clone());
+  return response;
+}
+
 self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
-  
-  // Skip non-GET requests
-  if (event.request.method !== 'GET') return;
-  
-  // Skip chrome-extension and other non-http(s) requests
-  if (!url.protocol.startsWith('http')) return;
-  
-  // App downloads go straight to the network: never cache a whole APK.
-  if (url.pathname.endsWith('.apk')) return;
 
-  // Skip API calls and external resources - always go to network
+  if (event.request.method !== 'GET') return;
+  if (!url.protocol.startsWith('http')) return;
+  // Other sites (station streams, the database, ads) go straight to the network.
   if (url.hostname !== self.location.hostname) return;
-  
-  // For navigation requests and app files - Network first, cache fallback
-  if (event.request.mode === 'navigate' || 
-      url.pathname.endsWith('.js') || 
-      url.pathname.endsWith('.css') || 
-      url.pathname.endsWith('.html') ||
-      url.pathname === '/') {
-    // Pages always come fresh from the server (revalidated, never from the HTTP cache), so an
-    // installed app picks up a new deploy the next time it loads.
-    const fresh = event.request.mode === 'navigate'
-      ? fetch(url.href, { cache: 'no-cache', credentials: 'same-origin' })
-      : fetch(event.request);
+  // App downloads are never cached; the deploy check must always see the live build.
+  if (url.pathname.endsWith('.apk') || url.pathname === '/version.json') return;
+
+  if (event.request.mode === 'navigate') {
+    event.respondWith((async () => {
+      const cached = await caches.match(pageKey(url));
+      const update = refreshPage(url);
+      if (cached) {
+        event.waitUntil(update.catch(() => undefined));
+        return cached;
+      }
+      try {
+        return await update;
+      } catch (e) {
+        // Offline on a page never opened before: the home page's copy runs the app.
+        return (await caches.match(new Request(url.origin + '/'))) || Response.error();
+      }
+    })());
+    return;
+  }
+
+  // Built code and styles have the content in their names and never change: cache first.
+  if (isAppFile(url)) {
     event.respondWith(
-      fresh
-        .then(response => {
-          // Clone and cache the fresh response
-          const responseClone = response.clone();
-          caches.open(CACHE_NAME).then(cache => {
-            cache.put(event.request, responseClone);
-          });
-          return response;
-        })
-        .catch(() => {
-          // Network failed, try cache
-          return caches.match(event.request);
-        })
+      caches.match(event.request).then(cached => cached || fetch(event.request).then(response => {
+        if (response.ok) {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then(cache => cache.put(event.request, copy));
+        }
+        return response;
+      }))
     );
     return;
   }
-  
-  // For static assets (images, fonts) - Cache first, network fallback
+
+  // Everything else on the site (images, logos, data): the cached copy, refreshed in the background.
   event.respondWith(
-    caches.match(event.request)
-      .then(cachedResponse => {
-        if (cachedResponse) {
-          // Return cached version and update cache in background
-          fetch(event.request).then(response => {
-            caches.open(CACHE_NAME).then(cache => {
-              cache.put(event.request, response);
-            });
-          }).catch(() => {});
-          return cachedResponse;
+    caches.match(event.request).then(cached => {
+      const network = fetch(event.request).then(response => {
+        if (response.ok) {
+          const copy = response.clone();
+          caches.open(CACHE_NAME).then(cache => cache.put(event.request, copy));
         }
-        
-        // Not in cache, fetch from network
-        return fetch(event.request)
-          .then(response => {
-            const responseClone = response.clone();
-            caches.open(CACHE_NAME).then(cache => {
-              cache.put(event.request, responseClone);
-            });
-            return response;
-          });
-      })
+        return response;
+      });
+      if (cached) {
+        event.waitUntil(network.catch(() => undefined));
+        return cached;
+      }
+      return network;
+    })
   );
 });
 
@@ -148,6 +166,17 @@ self.addEventListener('message', event => {
     self.skipWaiting();
   }
   
+  // Before the app reloads into a new build: fetch that build's page and code first, so the
+  // reload opens it from the cache instead of the old copy.
+  if (event.data && event.data.type === 'REFRESH_PAGE') {
+    const url = new URL(event.data.url);
+    event.waitUntil(
+      refreshPage(url)
+        .catch(() => undefined)
+        .then(() => event.ports[0] && event.ports[0].postMessage({ done: true }))
+    );
+  }
+
   if (event.data && event.data.type === 'GET_VERSION') {
     event.ports[0].postMessage({ version: CACHE_VERSION });
   }
