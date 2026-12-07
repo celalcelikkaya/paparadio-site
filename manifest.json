@@ -81,6 +81,12 @@
       "icons": [{ "src": "/pwa-icon-192.png", "sizes": "192x192" }]
     }
   ],
-  "related_applications": [],
+  "related_applications": [
+    {
+      "platform": "play",
+      "id": "online.paparadio.app",
+      "url": "https://play.google.com/store/apps/details?id=online.paparadio.app"
+    }
+  ],
   "prefer_related_applications": false
 }
