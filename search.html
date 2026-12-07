@@ -112,12 +112,31 @@
     ]
   }
   </script>
-  <script type="module" crossorigin src="/assets/index-CiAUl4xe.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-FW-fpx46.css">
+  <script type="module" crossorigin src="/assets/index-BgnUVvzo.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Cpk9iCxo.css">
 </head>
 
   <body>
     <div id="root"></div>
+    <!-- TV app only: the launch animation's plain brown background, drawn before the app's code
+         loads, so the APK's native splash (the same brown) hands over without a flash.
+         src/components/tv10ft/AppSplash.tsx takes over from it. -->
+    <script>
+      (function () {
+        var tv = false;
+        try {
+          var app = new URLSearchParams(location.search).get('app');
+          tv = /PapaRadioTV/.test(navigator.userAgent) || app === 'tv' ||
+            (app !== 'web' && sessionStorage.getItem('papa-tv-app') === '1');
+        } catch (e) {}
+        if (!tv) return;
+        var boot = document.createElement('div');
+        boot.id = 'tv-boot';
+        boot.setAttribute('aria-hidden', 'true');
+        boot.style.cssText = 'position:fixed;inset:0;z-index:300;background:#6b3518';
+        document.body.appendChild(boot);
+      })();
+    </script>
     <!-- Before the first paint: a first-time visitor on a phone keeps the home page's first
          screen drawn at build time (scripts/prerender-home.mjs, src/lib/firstScreen.ts). -->
     <script>
