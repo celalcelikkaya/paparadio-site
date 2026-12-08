@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "online.paparadio.app",
+      "sha256_cert_fingerprints": [
+        "0B:67:A3:73:E9:53:EB:CF:CF:36:17:5B:0D:D9:E5:51:3E:E2:13:71:AE:0A:F1:3A:E4:E9:3E:74:1C:3D:29:52"
+      ]
+    }
+  }
+]
