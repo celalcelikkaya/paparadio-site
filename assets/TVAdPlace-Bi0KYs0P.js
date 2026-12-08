@@ -1,0 +1,1 @@
+import{j as t,b6 as r,ae as l}from"./index-CzW6N1gQ.js";const n=({id:s,label:e,childDirected:a=!1,className:d})=>{const{caps:o}=l();return o.ads?t.jsx("div",{"data-ad-slot":s,"data-child-directed":a?"1":void 0,className:d,children:t.jsx(r,{slotId:s,label:e,aspect:16/3,childDirected:a})}):null};export{n as T};
