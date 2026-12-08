@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- No maximum-scale: people must be able to zoom. iOS zooming into text fields on focus is
+         stopped instead by 16px text in fields on touch screens (see index.css). -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="touch-callout" content="none" />
+    <title>Your badges | Papa Radio</title>
+    <meta name="description" content="Stream live FM stations worldwide &amp; enjoy Papa TV for kids. Experience 24/7 global music, news &amp; safe kids&#39; content with our premium PWA and Drive Mode.">
+    <meta name="author" content="Papa Radio" />
+    <meta name="p:domain_verify" content="4d3c482d95d1e2bf933b7e9c1faf206a" />
+    <meta name="gridinsoft-key" content="d5ww6094cva8b5d9f8kgsk0muvv6w6v0nt2fdy8ym6f6rltptw5paf8rp558dbrp" />
+    <link rel="canonical" href="https://paparadio.online/badges" />
+
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <link rel="apple-touch-icon" href="/pwa-icon.png" />
+    <meta name="theme-color" content="#121212" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <!-- No translucent status bar: on iOS 26 it makes the system blur the top of the page and
+         shortens the viewport (WebKit 317153, 301108). The opaque header supplies the bar colour. -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Papa Radio" />
+
+    
+    
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://paparadio.online/og-image.png">
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://paparadio.online/badges" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@paparadio" />
+    <meta name="twitter:image" content="https://paparadio.online/og-image.png">
+    
+  
+  
+  
+  
+  
+  
+  
+
+  <!--
+    Google AdSense — Publisher ID for Papa Radio.
+    The matching <meta name="google-adsense-account"> tag is required for
+    AdSense site verification.
+  -->
+  <!-- Station data and resized station logos are needed for the first screen. -->
+  <link rel="preload" href="/data/popular-stations.json" as="fetch" crossorigin="anonymous">
+  <link rel="preconnect" href="https://de1.api.radio-browser.info" crossorigin>
+  <link rel="preconnect" href="https://wsrv.nl">
+  <meta name="google-adsense-account" content="ca-pub-1346690221264781">
+  <!-- The AdSense script itself is added after the page is idle (src/lib/loadAdSense.ts). -->
+  
+  
+  
+  
+  
+  
+  
+  
+  <meta property="og:title" content="Your badges | Papa Radio">
+  <meta name="twitter:title" content="Your badges | Papa Radio">
+  <meta property="og:description" content="Stream live FM stations worldwide &amp; enjoy Papa TV for kids. Experience 24/7 global music, news &amp; safe kids&#39; content with our premium PWA and Drive Mode.">
+  <meta name="twitter:description" content="Stream live FM stations worldwide &amp; enjoy Papa TV for kids. Experience 24/7 global music, news &amp; safe kids&#39; content with our premium PWA and Drive Mode.">
+  <!-- Who we are, for search engines: tells Papa Radio at paparadio.online apart from other "Papa Radio" names. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://paparadio.online/#organization",
+        "name": "Papa Radio",
+        "alternateName": ["Paparadio", "paparadio.online", "Papa TV"],
+        "url": "https://paparadio.online/",
+        "logo": "https://paparadio.online/images/papa-radio-logo.png"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://paparadio.online/#website",
+        "name": "Papa Radio",
+        "alternateName": "paparadio.online",
+        "url": "https://paparadio.online/",
+        "publisher": { "@id": "https://paparadio.online/#organization" },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://paparadio.online/search?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "WebApplication",
+        "name": "Papa Radio",
+        "url": "https://paparadio.online/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires a modern web browser",
+        "description": "Free live radio from around the world and Papa TV, live kids TV channels. Works in the browser, installs as an app, with Drive mode and a TV mode for smart TVs.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@id": "https://paparadio.online/#organization" }
+      }
+    ]
+  }
+  </script>
+  <script type="module" crossorigin src="/assets/index-C5ZZqop0.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-FGALN75W.css">
+  <meta name="robots" content="noindex, follow">
+</head>
+
+  <body>
+    <div id="root"></div>
+    <!-- TV Mode devices, all but phones (src/lib/tablet.ts): the launch animation's plain brown background, drawn before the app's code
+         loads, so the APK's native splash (the same brown) hands over without a flash.
+         src/components/tv10ft/AppSplash.tsx takes over from it. -->
+    <script>
+      (function () {
+        var tv = false;
+        try {
+          var app = new URLSearchParams(location.search).get('app');
+          tv = /PapaRadioTV/.test(navigator.userAgent) || app === 'tv' ||
+            (app !== 'web' && sessionStorage.getItem('papa-tv-app') === '1');
+          // Everything but phones uses TV Mode, with the same launch animation (src/lib/tablet.ts);
+          // legal, admin and pairing pages keep the regular layout.
+          var ua = navigator.userAgent, touch = navigator.maxTouchPoints || 0;
+          var tablet = /iPad/.test(ua) || (/Macintosh/.test(ua) && touch > 1) ||
+            (/Android/i.test(ua) && !/Mobile/i.test(ua) && touch > 0);
+          var phone = !tablet && (/iPhone|iPod/.test(ua) || /Android.*Mobile|Mobi/i.test(ua));
+          var webPage = /^\/(privacy|terms|admin|link)(\/|$)/.test(location.pathname);
+          tv = !webPage && (tv || !phone);
+        } catch (e) {}
+        if (!tv) return;
+        var boot = document.createElement('div');
+        boot.id = 'tv-boot';
+        boot.setAttribute('aria-hidden', 'true');
+        boot.style.cssText = 'position:fixed;inset:0;z-index:300;background:#6b3518';
+        document.body.appendChild(boot);
+      })();
+    </script>
+    <!-- Before the first paint: a first-time visitor on a phone keeps the home page's first
+         screen drawn at build time (scripts/prerender-home.mjs, src/lib/firstScreen.ts). -->
+    <script>
+      (function () {
+        var first = false;
+        try { first = localStorage.length === 0; } catch (e) {}
+        window.__papaFirstVisit = first;
+        var shell = document.getElementById('first-screen');
+        if (shell && !(first && location.pathname === '/' && !location.search && window.innerWidth < 768)) shell.remove();
+      })();
+    </script>
+    
+    <!-- Service Worker Registration -->
+    <script>
+      const isPreviewOrDevHost = ['localhost', '127.0.0.1'].includes(window.location.hostname);
+
+      if ('serviceWorker' in navigator && !isPreviewOrDevHost) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then((registration) => {
+              console.log('SW registered: ', registration);
+            })
+            .catch((registrationError) => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      } else if ('serviceWorker' in navigator && isPreviewOrDevHost) {
+        navigator.serviceWorker.getRegistrations()
+          .then((registrations) => Promise.all(registrations.map((registration) => registration.unregister())))
+          .then(() => caches?.keys?.())
+          .then((cacheNames) => Promise.all((cacheNames || []).map((cacheName) => caches.delete(cacheName))))
+          .catch(() => {});
+      }
+    </script>
+  </body>
+</html>
