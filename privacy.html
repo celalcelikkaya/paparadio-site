@@ -113,8 +113,8 @@
     ]
   }
   </script>
-  <script type="module" crossorigin src="/assets/index-D-0SAbtq.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-CgPJD6hR.css">
+  <script type="module" crossorigin src="/assets/index-B-HT5gYD.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CiTidXGy.css">
 </head>
 
   <body>
@@ -172,13 +172,8 @@
 
       if ('serviceWorker' in navigator && !isPreviewOrDevHost) {
         window.addEventListener('load', () => {
-          navigator.serviceWorker.register(swTest ? '/sw.js?test=1' : '/sw.js')
-            .then((registration) => {
-              console.log('SW registered: ', registration);
-            })
-            .catch((registrationError) => {
-              console.log('SW registration failed: ', registrationError);
-            });
+          // A failed registration only means no offline copy; the site works as usual.
+          navigator.serviceWorker.register(swTest ? '/sw.js?test=1' : '/sw.js').catch(() => {});
         });
       } else if ('serviceWorker' in navigator && isPreviewOrDevHost) {
         navigator.serviceWorker.getRegistrations()

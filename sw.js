@@ -34,16 +34,13 @@ const STATIC_ASSETS = [
 
 // Install event - cache static assets and activate immediately
 self.addEventListener('install', event => {
-  console.log('[SW] Installing new version:', CACHE_VERSION);
   event.waitUntil(
     caches.open(CACHE_NAME)
       .then(cache => {
-        console.log('[SW] Caching static assets');
         return cache.addAll(STATIC_ASSETS);
       })
       .then(() => {
         // Force the waiting service worker to become active
-        console.log('[SW] Skip waiting');
         return self.skipWaiting();
       })
   );
@@ -51,7 +48,6 @@ self.addEventListener('install', event => {
 
 // Activate event - clean up old caches and take control immediately
 self.addEventListener('activate', event => {
-  console.log('[SW] Activating new version:', CACHE_VERSION);
   event.waitUntil(
     caches.keys()
       .then(cacheNames => {
@@ -59,14 +55,12 @@ self.addEventListener('activate', event => {
           cacheNames
             .filter(cacheName => cacheName.startsWith('papa-radio-') && cacheName !== CACHE_NAME)
             .map(cacheName => {
-              console.log('[SW] Deleting old cache:', cacheName);
               return caches.delete(cacheName);
             })
         );
       })
       .then(() => {
         // Take control of all clients immediately
-        console.log('[SW] Claiming clients');
         return self.clients.claim();
       })
   );
@@ -264,7 +258,6 @@ self.addEventListener('fetch', event => {
 // Listen for messages from the app
 self.addEventListener('message', event => {
   if (event.data && event.data.type === 'SKIP_WAITING') {
-    console.log('[SW] Received skip waiting message');
     self.skipWaiting();
   }
   
