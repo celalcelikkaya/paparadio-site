@@ -1,0 +1,1 @@
+import{j as e,bg as p,aq as r}from"./index-DjobYsTm.js";const l=({id:s,label:t,childDirected:a=!1,className:d})=>{const{caps:o}=r();return o.ads?e.jsx("div",{"data-ad-slot":s,"data-child-directed":a?"1":void 0,className:d,children:e.jsx(p,{slotId:s,label:t,aspect:16/3,childDirected:a,houseImage:a?"/ads/papa-tv-wide.webp":"/ads/papa-radio-wide.webp"})}):null};export{l as T};
