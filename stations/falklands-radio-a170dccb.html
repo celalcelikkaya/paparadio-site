@@ -28,7 +28,14 @@ h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:8px 0 12px}h2{font-size
 .grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
 .grid a{display:flex;align-items:center;gap:12px;background:#2a140a;border-radius:14px;padding:10px;color:#fff4e2;text-decoration:none}
 .grid a:hover{background:#3b1d0e}.grid img{background:#fff;border-radius:10px;flex-shrink:0}.grid b{display:block;font-size:15px;line-height:1.25}
-.grid small{color:#d9c3b0}.muted{color:#d9c3b0}footer{border-top:1px solid #3b1d0e;margin-top:40px;font-size:14px;color:#d9c3b0}
+.grid small{color:#d9c3b0}
+.tiles{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.tiles a{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;border-radius:10px;padding:12px;color:#fff;text-decoration:none;transition:transform .15s}
+.tiles a:hover{transform:scale(1.02)}.tiles b{position:relative;z-index:1;display:block;max-width:72%;font-size:18px;font-weight:800;line-height:1.15}
+.tiles small{position:relative;z-index:1;display:block;margin-top:4px;font-size:13px;opacity:.85}
+.tiles .art{position:absolute;right:-12px;bottom:-8px;width:68px;height:68px;transform:rotate(25deg);border-radius:6px;box-shadow:0 6px 16px rgba(0,0,0,.4);background:rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center}
+.tiles .art svg{width:50%;height:50%}
+.tiles img{position:absolute;right:-12px;bottom:-8px;width:68px;height:68px;transform:rotate(25deg);border-radius:6px;box-shadow:0 6px 16px rgba(0,0,0,.4)}.muted{color:#d9c3b0}footer{border-top:1px solid #3b1d0e;margin-top:40px;font-size:14px;color:#d9c3b0}
 footer a{margin-right:16px}</style>
 </head><body>
 <header><a class="brand" href="/"><img src="/favicon-192.png" width="40" height="40" alt="">Papa Radio</a><a class="btn small" href="/">Open the app</a></header>
@@ -43,6 +50,6 @@ footer a{margin-right:16px}</style>
 <h2>More radio from Falkland Islands</h2><ul class="grid"><li><a href="/stations/falklands-radio-530-stanley-97887f52"><img src="https://paparadio.online/images/papa-radio-logo.png" width="48" height="48" alt="" loading="lazy"><span><b>Falklands Radio 530 Stanley</b><small>Falkland Islands · Bbc News, Local News Weather, Music</small></span></a></li></ul>
 
 </main>
-<footer><p><a href="/">Papa Radio</a><a href="/countries/">Radio by country</a><a href="/genres/">Radio by genre</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></p>
+<footer><p><a href="/">Papa Radio</a><a href="/countries/">Radio by country</a><a href="/genres/">Radio by genre</a><a href="/kids-tv">Kids TV</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></p>
 <p>Papa Radio: free live radio from around the world, on your phone, computer and TV.</p></footer>
 </body></html>

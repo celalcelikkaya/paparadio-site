@@ -113,8 +113,8 @@
     ]
   }
   </script>
-  <script type="module" crossorigin src="/assets/index-BlOLWKlP.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-BBKZnW9Z.css">
+  <script type="module" crossorigin src="/assets/index-D-0SAbtq.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CgPJD6hR.css">
 </head>
 
   <body>
@@ -160,11 +160,19 @@
     
     <!-- Service Worker Registration -->
     <script>
-      const isPreviewOrDevHost = ['localhost', '127.0.0.1'].includes(window.location.hostname);
+      // On this computer the offline copy is off, unless ?swtest=1 turns it on (until ?swtest=0)
+      // to try it locally.
+      const swTestFlag = new URLSearchParams(location.search).get('swtest');
+      try {
+        if (swTestFlag === '1') localStorage.setItem('papa-sw-test', '1');
+        if (swTestFlag === '0') localStorage.removeItem('papa-sw-test');
+      } catch (e) {}
+      const swTest = (() => { try { return localStorage.getItem('papa-sw-test') === '1'; } catch (e) { return false; } })();
+      const isPreviewOrDevHost = ['localhost', '127.0.0.1'].includes(window.location.hostname) && !swTest;
 
       if ('serviceWorker' in navigator && !isPreviewOrDevHost) {
         window.addEventListener('load', () => {
-          navigator.serviceWorker.register('/sw.js')
+          navigator.serviceWorker.register(swTest ? '/sw.js?test=1' : '/sw.js')
             .then((registration) => {
               console.log('SW registered: ', registration);
             })

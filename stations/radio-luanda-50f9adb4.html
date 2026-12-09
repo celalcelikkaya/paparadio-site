@@ -28,7 +28,14 @@ h1{font-size:clamp(28px,5vw,44px);line-height:1.1;margin:8px 0 12px}h2{font-size
 .grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
 .grid a{display:flex;align-items:center;gap:12px;background:#2a140a;border-radius:14px;padding:10px;color:#fff4e2;text-decoration:none}
 .grid a:hover{background:#3b1d0e}.grid img{background:#fff;border-radius:10px;flex-shrink:0}.grid b{display:block;font-size:15px;line-height:1.25}
-.grid small{color:#d9c3b0}.muted{color:#d9c3b0}footer{border-top:1px solid #3b1d0e;margin-top:40px;font-size:14px;color:#d9c3b0}
+.grid small{color:#d9c3b0}
+.tiles{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.tiles a{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;border-radius:10px;padding:12px;color:#fff;text-decoration:none;transition:transform .15s}
+.tiles a:hover{transform:scale(1.02)}.tiles b{position:relative;z-index:1;display:block;max-width:72%;font-size:18px;font-weight:800;line-height:1.15}
+.tiles small{position:relative;z-index:1;display:block;margin-top:4px;font-size:13px;opacity:.85}
+.tiles .art{position:absolute;right:-12px;bottom:-8px;width:68px;height:68px;transform:rotate(25deg);border-radius:6px;box-shadow:0 6px 16px rgba(0,0,0,.4);background:rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center}
+.tiles .art svg{width:50%;height:50%}
+.tiles img{position:absolute;right:-12px;bottom:-8px;width:68px;height:68px;transform:rotate(25deg);border-radius:6px;box-shadow:0 6px 16px rgba(0,0,0,.4)}.muted{color:#d9c3b0}footer{border-top:1px solid #3b1d0e;margin-top:40px;font-size:14px;color:#d9c3b0}
 footer a{margin-right:16px}</style>
 </head><body>
 <header><a class="brand" href="/"><img src="/favicon-192.png" width="40" height="40" alt="">Papa Radio</a><a class="btn small" href="/">Open the app</a></header>
@@ -43,6 +50,6 @@ footer a{margin-right:16px}</style>
 <h2>More radio from Angola</h2><ul class="grid"><li><a href="/stations/radio-fe-angola-e7ceeac8"><img src="https://paparadio.online/images/papa-radio-logo.png" width="48" height="48" alt="" loading="lazy"><span><b>Rádio Fé Angola</b><small>Angola · ReligiÃO</small></span></a></li><li><a href="/stations/ebnezer-radio-2351337a"><img src="https://paparadio.online/images/papa-radio-logo.png" width="48" height="48" alt="" loading="lazy"><span><b>Ebnézer Rádio</b><small>Angola · Religion</small></span></a></li><li><a href="/stations/absolute-country-20bbd0c4"><img src="https://paparadio.online/images/papa-radio-logo.png" width="48" height="48" alt="" loading="lazy"><span><b>Absolute country</b><small>Angola · Country</small></span></a></li><li><a href="/stations/radio-kuia-bue-41eace33"><img src="https://wsrv.nl/?url=https%3A%2F%2Fblogger.googleusercontent.com%2Fimg%2Fa%2FAVvXsEjaxhBAuprxwqueMvQ9jmw8MD5rxew5OUYBENkO36-lOsH4bgVHalTTHO_O-mSgXnyTKK5-K97ZXQJ7LOn3FUjlOFsUv-cRszHhFPbyG_dbU4dUsRzOxjzTiiMefGk4cBMR48K1VrVqPa5GMKjA2N0qbBtWIsY_yI0CISj4u0z0UXLWujPAVDkBylI9Or4%3Ds495&amp;w=96&amp;h=96&amp;fit=contain&amp;cbg=white&amp;output=webp&amp;default=https%3A%2F%2Fpaparadio.online%2Fimages%2Fpapa-radio-logo.png" width="48" height="48" alt="" loading="lazy"><span><b>Radio Kuia Bue</b><small>Angola · African Music, Salsa</small></span></a></li><li><a href="/stations/afriradio-b0e6dd00"><img src="https://paparadio.online/images/papa-radio-logo.png" width="48" height="48" alt="" loading="lazy"><span><b>AfriRádio</b><small>Angola</small></span></a></li></ul>
 
 </main>
-<footer><p><a href="/">Papa Radio</a><a href="/countries/">Radio by country</a><a href="/genres/">Radio by genre</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></p>
+<footer><p><a href="/">Papa Radio</a><a href="/countries/">Radio by country</a><a href="/genres/">Radio by genre</a><a href="/kids-tv">Kids TV</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></p>
 <p>Papa Radio: free live radio from around the world, on your phone, computer and TV.</p></footer>
 </body></html>
