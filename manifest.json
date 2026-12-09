@@ -44,11 +44,11 @@
   ],
   "screenshots": [
     {
-      "src": "/screenshot-wide-2026.png",
+      "src": "/install-wide.png",
       "sizes": "1280x720",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "Papa Radio home with popular stations"
+      "label": "Papa Radio: world radio and live kids TV, one free app"
     },
     {
       "src": "/screenshot-narrow-2026.png",
