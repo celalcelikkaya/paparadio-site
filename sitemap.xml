@@ -7286,12 +7286,12 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/stations/station-ec4aa3a1</loc>
+    <loc>https://paparadio.online/stations/988-fm-6ee52ee9</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/stations/988-fm-6ee52ee9</loc>
+    <loc>https://paparadio.online/stations/station-ec4aa3a1</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -9361,12 +9361,12 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/stations/delta-radio-indie-96120d31</loc>
+    <loc>https://paparadio.online/stations/paisa-estereo-96054151</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/stations/paisa-estereo-96054151</loc>
+    <loc>https://paparadio.online/stations/delta-radio-indie-96120d31</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -10236,12 +10236,12 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/stations/fm-radio-manele-f8c19e4d</loc>
+    <loc>https://paparadio.online/stations/station-4746a29f</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/stations/station-4746a29f</loc>
+    <loc>https://paparadio.online/stations/fm-radio-manele-f8c19e4d</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -11781,12 +11781,12 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/stations/cool-fahrenheit-0c1aae6c</loc>
+    <loc>https://paparadio.online/stations/radio-cooperativa-8bc8f710</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/stations/radio-cooperativa-8bc8f710</loc>
+    <loc>https://paparadio.online/stations/cool-fahrenheit-0c1aae6c</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -12571,12 +12571,12 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/stations/classic-rock-radio-960f0a94</loc>
+    <loc>https://paparadio.online/stations/slbc-city-fm-78debbbd</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/stations/slbc-city-fm-78debbbd</loc>
+    <loc>https://paparadio.online/stations/classic-rock-radio-960f0a94</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -13486,17 +13486,17 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/station-e8ac5c8f</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/stokokkino-9622b8e0</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://paparadio.online/stations/technolovers-minimal-01fa3ef0</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/station-e8ac5c8f</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -13521,6 +13521,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/aljazeera-5d9e440c</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/exclusively-bob-marley-996a804e</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -13532,11 +13537,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/1-fm-club-1-radio-962a77ca</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/aljazeera-5d9e440c</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -15346,12 +15346,12 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/stations/rama-fm-bandung-104-7-fm-33f8be1d</loc>
+    <loc>https://paparadio.online/stations/adn-c67066ca</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/stations/adn-c67066ca</loc>
+    <loc>https://paparadio.online/stations/rama-fm-bandung-104-7-fm-33f8be1d</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -18076,17 +18076,17 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/station-44b20dae</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/la-poderosa-ciudad-juarez-107-5-fm-xhnz-fm-radiorama-ciudad-bdc74cec</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://paparadio.online/stations/radio-del-amor-e82b30fa</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/station-44b20dae</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -18596,12 +18596,12 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/stations/aziz-mustaphi-a182e5ba</loc>
+    <loc>https://paparadio.online/stations/station-4a3ee109</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/stations/station-4a3ee109</loc>
+    <loc>https://paparadio.online/stations/aziz-mustaphi-a182e5ba</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -19986,6 +19986,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/tekno1-780f330e</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/181-fm-salsa-961d3894</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -20017,11 +20022,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/rmf-party-960f7fd2</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/tekno1-780f330e</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -21581,6 +21581,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/bio-bio-valparaiso-958500b0</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/m2o-484e2020</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -21612,11 +21617,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/1-fm-adult-urban-hits-choice-radio-962a6dd5</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/bio-bio-valparaiso-958500b0</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -26531,6 +26531,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/bio-bio-concepcion-98-1-e1ae13df</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/bmz-radio-89d68203</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -26562,11 +26567,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/antenne-bayern-greatest-hits-1192ac28</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/bio-bio-concepcion-98-1-e1ae13df</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -27961,6 +27961,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/radio-cristiana-95-7-6910b5f0</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/cnr-4-274fd83d</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -27982,11 +27987,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/kolombia-estereo-salsa-barranquillera-7c40631d</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/radio-cristiana-95-7-6910b5f0</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -29436,6 +29436,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/station-516662ee</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/top-100-dj-charts-remix-deejay-radio-club-radio-house-edm-te-29717342</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -29467,11 +29472,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/house-hits-9b274cba</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/station-516662ee</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -30221,6 +30221,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/station-c96c5fd7</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/107-5-kiss-fm-c3d8d912</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -30292,11 +30297,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/yunque93-f52c1c18</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/station-c96c5fd7</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -30971,6 +30971,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/station-c82665f5</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/workout-by-rautemusik-rm-fm-877fb292</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -30982,6 +30987,11 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/1000-weihnachten-fe6cadad</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/stations/cctv-1-47ee61a3</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -31051,11 +31061,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/stations/station-c82665f5</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://paparadio.online/stations/0-n-greatest-hits-on-radio-65d17a0e</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -31077,11 +31082,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/caroline-flashback-62577b6d</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/cctv-1-47ee61a3</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -34996,6 +34996,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/relax-fm-smooth-jazz-b9f1682b</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/traxx-fm-house-f35f16ac</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -35017,11 +35022,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/radio-gafsa-488b0c1b</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/relax-fm-smooth-jazz-b9f1682b</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -40216,6 +40216,16 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/station-93a9c4da</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/stations/station-27e0d087</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/0-n-gold-on-radio-f36b67a6</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -40322,16 +40332,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/202-72a04ab0</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/station-93a9c4da</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/station-27e0d087</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -41626,6 +41626,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/radio-cristiana-colombia-4603909d</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/radio-esperance-musique-sacree-960e4f1a</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -41722,11 +41727,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/radio-19-9624edef</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/radio-cristiana-colombia-4603909d</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -41846,6 +41846,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/station-cadbac7a</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/100hitz-urban-hitz-a9943352</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -41917,11 +41922,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/zeno-fm-7c426f02</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/station-cadbac7a</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -43996,6 +43996,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/fairchildren-radio-7442e515</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/intergalactic-fm-cybernetic-broadcasting-system-eaa07cbe</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -44067,11 +44072,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/chilli-zet-world-jazz-23570eaa</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/fairchildren-radio-7442e515</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -46366,6 +46366,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/asiafm-ca368d8d</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/bigfm-baden-wurttemberg-9643ac0a</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -46427,11 +46432,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/0r-piano-classical-klassik-solopiano-elegant-relax-calm-inst-79839c1c</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/asiafm-ca368d8d</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -51191,6 +51191,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/mix-ochentas-new-wave-glam-y-rock-de-los-80s-a72034fb</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/beirutnights-com-f67ab7d6</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -51342,11 +51347,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/station-a2f6af28</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/mix-ochentas-new-wave-glam-y-rock-de-los-80s-a72034fb</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -51716,6 +51716,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/station-4a809d60</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/105-5-spreeradio-live-1847161e</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -51842,11 +51847,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/106-3-c892d5ff</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/station-4a809d60</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -52161,6 +52161,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/chkg-fm-96-1-fairchild-radio-vancouver-bc-628e41f5</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/classicfm-m-movies-4823a3c1</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -52332,11 +52337,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/antena-8-100-1-fm-2372baf4</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/chkg-fm-96-1-fairchild-radio-vancouver-bc-628e41f5</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -54456,6 +54456,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/station-2f72f08a</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/station-ed2cc553</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -54597,11 +54602,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/station-3e71f3bc</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/station-2f72f08a</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -55376,6 +55376,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/am873-e4c1345b</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/station-a9639794</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -55472,11 +55477,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/rus-ukr-official-stream-fbc0f7d3</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/am873-e4c1345b</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -55811,6 +55811,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/fm89-5-35e17586</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/1-fm-reggae-252fa0a6</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -55847,6 +55852,11 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/a-m-ambient-7c69ffcd</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/stations/ac878-fm-61499fbc</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -55981,11 +55991,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/stations/fm89-5-35e17586</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://paparadio.online/stations/amor-solo-pop-pop-y-baladas-en-espanol-290a6027</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -56002,11 +56007,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/a-para-728789a2</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/ac878-fm-61499fbc</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -56217,6 +56217,11 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/1a-urban-music-76b20fe9</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/stations/2day-mix-radio-c67374fe</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -56442,11 +56447,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/24-7-legends-629f2dfd</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/2day-mix-radio-c67374fe</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -61686,6 +61686,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/m-radio-0f80da62</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/mantra-fm-fd739ac7</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -61907,11 +61912,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/lav-radio-27effcfc</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/m-radio-0f80da62</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -62881,6 +62881,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/aac-77f888ca</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/la-tapatia-103-5-gdl-103-5-fm-xhrx-fm-radiorama-de-occidente-1806fece</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -63087,11 +63092,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/station-c0c84956</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/aac-77f888ca</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -65931,6 +65931,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/asiafm-39619832</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/bavarias-best-ballads-b0501449</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -66182,11 +66187,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/afrofusion-gospel-radio-0bed2842</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/asiafm-39619832</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -66736,6 +66736,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/774-abc-melbourne-7f058c26</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/94-3-rs2-top-40-4399be89</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -67027,11 +67032,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/1-splash-spa-29de6c98</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/774-abc-melbourne-7f058c26</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -70081,6 +70081,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/stations/besame-100-7-fm-cucuta-e4c8bb20</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/stations/bible-esperance-29be6151</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -70432,11 +70437,6 @@
   </url>
   <url>
     <loc>https://paparadio.online/stations/bbn-portuguese-c05f4f24</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/stations/besame-100-7-fm-cucuta-e4c8bb20</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>

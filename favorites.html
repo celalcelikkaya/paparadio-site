@@ -28,9 +28,10 @@
     <style>html{background-color:#121212}</style>
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <!-- No translucent status bar: on iOS 26 it makes the system blur the top of the page and
-         shortens the viewport (WebKit 317153, 301108). The opaque header supplies the bar colour. -->
-    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <!-- A solid black status bar, never translucent: translucent makes iOS 26 blur the top of the page
+         and shortens the viewport (WebKit 317153, 301108), and "default" let iOS tint the bar from
+         the launch screen's brown on iPads. iOS reads this only when the app is added. -->
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
     <meta name="apple-mobile-web-app-title" content="Papa Radio" />
 
     
@@ -116,7 +117,7 @@
     ]
   }
   </script>
-  <script type="module" crossorigin src="/assets/index-C0eJ-7-N.js"></script>
+  <script type="module" crossorigin src="/assets/index-BqJ55ykF.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/index-C5InEncC.css">
   <meta name="robots" content="noindex, follow">
 </head>
