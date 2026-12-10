@@ -23,6 +23,9 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
     <link rel="apple-touch-icon" href="/pwa-icon.png" />
     <meta name="theme-color" content="#121212" />
+    <!-- iOS 26 paints the home-screen app's status bar from the background colour at the top of the
+         page (fixed elements first, then the page), not from theme-color: keep that colour dark. -->
+    <style>html{background-color:#121212}</style>
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <!-- No translucent status bar: on iOS 26 it makes the system blur the top of the page and
@@ -113,7 +116,7 @@
     ]
   }
   </script>
-  <script type="module" crossorigin src="/assets/index-OZXhunhn.js"></script>
+  <script type="module" crossorigin src="/assets/index-C0eJ-7-N.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/index-C5InEncC.css">
 </head>
 
@@ -142,7 +145,8 @@
         var boot = document.createElement('div');
         boot.id = 'tv-boot';
         boot.setAttribute('aria-hidden', 'true');
-        boot.style.cssText = 'position:fixed;inset:0;z-index:300;background:#6b3518';
+        // The brown is an image, not a background colour, so iOS does not paint the status bar with it.
+        boot.style.cssText = 'position:fixed;inset:0;z-index:300;background-image:linear-gradient(#6b3518,#6b3518)';
         document.body.appendChild(boot);
       })();
     </script>
