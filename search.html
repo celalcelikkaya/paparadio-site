@@ -117,7 +117,7 @@
     ]
   }
   </script>
-  <script type="module" crossorigin src="/assets/index-BqJ55ykF.js"></script>
+  <script type="module" crossorigin src="/assets/index-CO6Adytu.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/index-C5InEncC.css">
 </head>
 
@@ -146,8 +146,10 @@
         var boot = document.createElement('div');
         boot.id = 'tv-boot';
         boot.setAttribute('aria-hidden', 'true');
-        // The brown is an image, not a background colour, so iOS does not paint the status bar with it.
-        boot.style.cssText = 'position:fixed;inset:0;z-index:300;background-image:linear-gradient(#6b3518,#6b3518)';
+        // iPads tint the home-screen app's status bar with the top of the screen as it opens, so the
+        // launch screen is the app's dark there (src/components/tv10ft/AppSplash.tsx does the same).
+        var bg = /iPad/.test(ua) || (/Macintosh/.test(ua) && touch > 1) ? '#121212' : '#6b3518';
+        boot.style.cssText = 'position:fixed;inset:0;z-index:300;background-image:linear-gradient(' + bg + ',' + bg + ')';
         document.body.appendChild(boot);
       })();
     </script>

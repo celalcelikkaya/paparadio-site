@@ -100,6 +100,7 @@ async function refreshPage(url) {
 // compressed), one file at a time, so every screen opens at once and works without a
 // connection. Files of older builds are dropped, so the copy never grows.
 let warming = null;
+const PREVIOUS_FILES = '/__papa-warmed-files';
 async function warmApp() {
   const conn = self.navigator && self.navigator.connection;
   if (conn && conn.saveData) return;
@@ -108,6 +109,10 @@ async function warmApp() {
   const files = await res.json();
   const keep = new Set(files);
   const cache = await caches.open(CACHE_NAME);
+  // The previous build's screens stay too: an app still open on that build (updates wait while
+  // the radio plays) loads them when it changes screen, and without them it had to reload.
+  const previous = await cache.match(PREVIOUS_FILES);
+  if (previous) for (const file of await previous.json().catch(() => [])) keep.add(file);
   // A page kept on the device still starts with its own build's files until it is refreshed;
   // those stay too, so an older copy never opens to a blank screen.
   for (const request of await cache.keys()) {
@@ -129,6 +134,7 @@ async function warmApp() {
       return; // The connection dropped; the next launch carries on.
     }
   }
+  await cache.put(PREVIOUS_FILES, new Response(JSON.stringify(files), { headers: { 'content-type': 'application/json' } }));
 }
 
 // The last station lists (countries, genres, search) and station logos, kept on the device
