@@ -1,0 +1,6 @@
+import{c as h,g as l,r as s,j as m}from"./index-CJnLZQ8N.js";/**
+ * @license lucide-react v0.462.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const f=h("History",[["path",{d:"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8",key:"1357e3"}],["path",{d:"M3 3v5h5",key:"1xhq8a"}],["path",{d:"M12 7v5l4 2",key:"1fdv2h"}]]),a="papa-greeted",i=8e3,v=500,w=t=>t<5?"Good night":t<12?"Good morning":t<18?"Good afternoon":"Good evening",y=()=>{var r;const{profile:t,ready:e}=l(),[c,d]=s.useState(!1),[o,u]=s.useState(()=>{try{return sessionStorage.getItem(a)!=="1"}catch{return!1}});if(s.useEffect(()=>{if(!o||!e)return;try{sessionStorage.setItem(a,"1")}catch{}const g=window.setTimeout(()=>d(!0),i-v),p=window.setTimeout(()=>u(!1),i);return()=>{window.clearTimeout(g),window.clearTimeout(p)}},[o,e]),!o||!e)return null;const n=(r=t==null?void 0:t.display_name)==null?void 0:r.split(" ")[0];return m.jsxs("p",{"aria-live":"polite",className:`tv-short-hide ${c?"tv-greet-out":"tv-greet-in"} pointer-events-none fixed right-[var(--t-gutter)] top-[3.5vh] z-20 text-[clamp(15px,1.5vw,22px)] font-semibold drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]`,children:[w(new Date().getHours()),n?`, ${n}`:""]})};export{f as H,y as T,w as g};
