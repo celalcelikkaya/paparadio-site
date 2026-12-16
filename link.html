@@ -117,7 +117,39 @@
     ]
   }
   </script>
-  <script type="module" crossorigin src="/assets/index-BLsWG2Dc.js"></script>
+  <!-- Decided before anything in <body> can paint: on TV Mode devices (all but phones) the page
+       stays the launch screen's brown, and the home page drawn at build time is only shown to a
+       first-time visitor on a phone. Without this, the build-time home flashed up on a computer
+       for a moment before the launch animation (the scripts in <body> come after it). -->
+  <style>
+    html.boot-tv, html.boot-tv body { background: #6b3518 !important; }
+    html.boot-tv.boot-dark, html.boot-tv.boot-dark body { background: #121212 !important; }
+    html.boot-tv #first-screen, html.no-first-screen #first-screen { display: none !important; }
+  </style>
+  <script>
+    (function () {
+      var c = document.documentElement.classList;
+      try {
+        var ua = navigator.userAgent, touch = navigator.maxTouchPoints || 0;
+        var app = new URLSearchParams(location.search).get('app');
+        var tablet = /iPad/.test(ua) || (/Macintosh/.test(ua) && touch > 1) ||
+          (/Android/i.test(ua) && !/Mobile/i.test(ua) && touch > 0);
+        var phone = !tablet && (/iPhone|iPod/.test(ua) || /Android.*Mobile|Mobi/i.test(ua));
+        var webPage = /^\/(privacy|terms|admin|link)(\/|$)/.test(location.pathname);
+        var tvApp = /PapaRadioTV/.test(ua) || app === 'tv' ||
+          (app !== 'web' && sessionStorage.getItem('papa-tv-app') === '1');
+        if (!webPage && (tvApp || !phone)) {
+          c.add('boot-tv');
+          if (/iPad/.test(ua) || (/Macintosh/.test(ua) && touch > 1)) c.add('boot-dark');
+        }
+        var first = localStorage.length === 0;
+        if (!(first && location.pathname === '/' && !location.search && window.innerWidth < 768)) c.add('no-first-screen');
+      } catch (e) {
+        c.add('no-first-screen');
+      }
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/index-D4IyrMZY.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/index-CC2eqXOK.css">
   <meta name="robots" content="noindex, follow">
 </head>
