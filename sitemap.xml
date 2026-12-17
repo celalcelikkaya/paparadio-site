@@ -1461,17 +1461,17 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/hot-adult-contemporary</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://paparadio.online/genres/hardcore</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://paparadio.online/genres/rest-asia</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/hot-adult-contemporary</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1581,11 +1581,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/contemporary-hits</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://paparadio.online/genres/radio-caprice</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1627,6 +1622,11 @@
   </url>
   <url>
     <loc>https://paparadio.online/genres/cumbia</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/contemporary-hits</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
