@@ -26,6 +26,7 @@ Papa Radio puts world radio and live kids TV together in one free app. On a TV o
 - On TVs, tablets and computers it opens as a full screen TV Mode
 - On phones it has its own layout, and holding the phone sideways switches to TV Mode
 - An Android TV app for TV boxes, used with the remote
+- An Alexa skill for Echo speakers set to English: say "Alexa, open Papa Radio", then ask for a station, a genre or a country
 - Drive mode for the car: big, simple buttons and voice control ("next", "louder", "pause")
 - Lock screen and headphone controls on phones, and a sleep timer
 - Installs as an app on phones, tablets and computers
