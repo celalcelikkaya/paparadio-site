@@ -1,0 +1,59 @@
+# Papa Radio
+
+> Papa Radio is a free app for live radio from around the world, with Papa TV, free live TV channels for kids, in the same app. It works in the browser on phones, tablets, computers and TVs, and is also in the Microsoft Store, the Amazon Appstore and as an Android TV app. It is made by Oxtry, a small independent developer.
+
+## What makes it different
+
+Papa Radio puts world radio and live kids TV together in one free app. On a TV or computer it looks and works like a streaming app and can be used with a TV remote. In the car it has a Drive mode with voice control. Ads are placed so they never cut into what you hear or watch.
+
+## Radio
+
+- Thousands of live radio stations from more than 200 countries: music, news, talk and culture
+- Browse by country or genre, search by name, and see what is popular where you live
+- Picks for you, based on the genres you like
+- See the song and artist that are playing, when the station sends them
+- Streams that stop working are left out, so the stations you see actually play
+- The station directory comes from Radio Browser, a free and open directory of internet radio; each station plays from its own stream
+
+## Papa TV for kids
+
+- Free live TV channels made for children, from many countries: cartoons, songs and shows
+- These are channels their broadcasters already offer to everyone at no cost; Papa TV only shows the channel, and the programmes belong to the channels that make them
+- Comments on each channel are kept child friendly: links and rude words are blocked, and reported comments are hidden
+
+## Made for every screen
+
+- On TVs, tablets and computers it opens as a full screen TV Mode
+- On phones it has its own layout, and holding the phone sideways switches to TV Mode
+- An Android TV app for TV boxes, used with the remote
+- Drive mode for the car: big, simple buttons and voice control ("next", "louder", "pause")
+- Lock screen and headphone controls on phones, and a sleep timer
+- Installs as an app on phones, tablets and computers
+
+## Yours
+
+- My List and Recently played, kept on every device when you sign in
+- 14 listening badges, for things like hours listened, stations from new countries, a 7 day streak and late night listening
+- Share any station or channel with a link that opens it straight away
+
+## Price
+
+Papa Radio is free, with no paywall and no subscription, and is paid for by a few ads. You can try it without an account: the first day is unlimited, then 5 new stations or channels a day. A free sign-in removes the limit and unlocks Drive mode.
+
+## Main pages
+
+- [Home](https://paparadio.online/): start listening, popular stations where you are
+- [Radio by country](https://paparadio.online/countries/): live stations grouped by country
+- [Radio by genre](https://paparadio.online/genres/): live stations grouped by genre
+- [Papa TV](https://paparadio.online/kids-tv): free live TV channels for kids
+- [Search](https://paparadio.online/search): find a station by name
+- [About](https://paparadio.online/about): who makes Papa Radio, where the stations come from, common questions
+- [Contact](https://paparadio.online/contact): questions, broken stations, station owners
+- [Privacy policy](https://paparadio.online/privacy)
+- [Terms](https://paparadio.online/terms)
+
+## Get the app
+
+- [Microsoft Store](https://apps.microsoft.com/detail/9P850G3GKFKF)
+- [Amazon Appstore](https://www.amazon.com/gp/mas/dl/android?p=online.paparadio.app)
+- On Android, iPhone and iPad it installs straight from the browser as an app
