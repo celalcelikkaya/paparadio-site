@@ -17,7 +17,14 @@
 
     <!-- PWA Manifest -->
     <link rel="manifest" href="/manifest.json" />
-
+    <!-- Windows has the app in the Microsoft Store, so a browser tab there gets no manifest and the
+         browser shows no install icon of its own. The Store app and copies installed earlier open
+         in their own window and keep it. -->
+    <script>
+      if (/Windows NT/.test(navigator.userAgent) && window.matchMedia('(display-mode: browser)').matches) {
+        document.querySelector('link[rel="manifest"]').remove();
+      }
+    </script>
 
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
@@ -161,7 +168,7 @@
       }
     })();
   </script>
-  <script type="module" crossorigin src="/assets/index-hkaHhAdm.js"></script>
+  <script type="module" crossorigin src="/assets/index-XjbHxLot.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/index-CC2eqXOK.css">
 </head>
 
