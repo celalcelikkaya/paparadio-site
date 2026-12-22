@@ -582,6 +582,7 @@
     <loc>https://paparadio.online/genres/80s</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://paparadio.online/images/scenes/80s-radio.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://paparadio.online/genres/hits</loc>
@@ -758,6 +759,7 @@
     <loc>https://paparadio.online/genres/country</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://paparadio.online/images/scenes/country-radio.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://paparadio.online/genres/information</loc>
@@ -864,6 +866,7 @@
     <loc>https://paparadio.online/genres/reggae</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://paparadio.online/images/scenes/reggae-radio.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://paparadio.online/genres/musica-en-espanol</loc>
@@ -920,6 +923,7 @@
     <loc>https://paparadio.online/genres/salsa</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://paparadio.online/images/scenes/salsa-radio.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://paparadio.online/genres/local-radio</loc>
@@ -1315,6 +1319,7 @@
     <loc>https://paparadio.online/genres/party</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://paparadio.online/images/scenes/party-radio.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://paparadio.online/genres/internet-radio</loc>
@@ -1355,6 +1360,7 @@
     <loc>https://paparadio.online/genres/lofi</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://paparadio.online/images/scenes/lofi-radio.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://paparadio.online/genres/iheart-radio</loc>
