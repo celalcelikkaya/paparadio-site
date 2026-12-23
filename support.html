@@ -144,6 +144,10 @@
     html.boot-tv, html.boot-tv body { background: #6b3518 !important; }
     html.boot-tv.boot-dark, html.boot-tv.boot-dark body { background: #121212 !important; }
     html.boot-tv #first-screen, html.no-first-screen #first-screen { display: none !important; }
+    /* A button tapped before the app is ready (src/lib/firstScreen.ts). */
+    #first-screen [data-early-tap] { opacity: 0.6; animation: early-tap 0.9s ease-in-out infinite alternate; }
+    @keyframes early-tap { from { opacity: 0.85; } to { opacity: 0.45; } }
+    @media (prefers-reduced-motion: reduce) { #first-screen [data-early-tap] { animation: none; } }
   </style>
   <script>
     (function () {
@@ -168,8 +172,8 @@
       }
     })();
   </script>
-  <script type="module" crossorigin src="/assets/index-BZhZjzP2.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-DFbpB9Dw.css">
+  <script type="module" crossorigin src="/assets/index-DhwuciRW.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CKLizX9f.css">
 </head>
 
   <body>
@@ -213,6 +217,18 @@
         window.__papaFirstVisit = first;
         var shell = document.getElementById('first-screen');
         if (shell && !(first && location.pathname === '/' && !location.search && window.innerWidth < 768)) shell.remove();
+        else if (shell) shell.addEventListener('click', function (e) {
+          // No code is behind this copy yet: keep the last tapped button for the app to press
+          // (src/lib/firstScreen.ts), and let it pulse so the tap is seen. Sharing, full screen
+          // and scrolling only make sense at the moment of the tap.
+          var b = e.target.closest && e.target.closest('button');
+          if (!b || /^(Share |Full screen|Scroll )/.test(b.getAttribute('aria-label') || '')) return;
+          var last = window.__papaEarlyTap;
+          if (last) last.removeAttribute('data-early-tap');
+          window.__papaEarlyTap = b;
+          b.setAttribute('data-early-tap', '');
+          if (window.__papaOnEarlyTap) window.__papaOnEarlyTap();
+        });
       })();
     </script>
     
