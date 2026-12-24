@@ -1,1 +1,0 @@
-import{j as r}from"./index-1UIPm5ml.js";import{LegalTVContext as t,Privacy as a,Terms as e}from"./Legal-CzrG8Gqf.js";import{T as s}from"./TVBackButton-8IXy6kLR.js";import"./arrow-left-DIequVq1.js";const p=({page:o})=>r.jsx(t.Provider,{value:r.jsx(s,{alwaysProfile:!0}),children:o==="privacy"?r.jsx(a,{}):r.jsx(e,{})});export{p as default};

@@ -145,11 +145,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/countries/costa-rica</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://paparadio.online/countries/croatia</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -230,7 +225,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/countries/haiti</loc>
+    <loc>https://paparadio.online/countries/honduras</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -380,6 +375,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/countries/panama</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/countries/peru</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -396,6 +396,16 @@
   </url>
   <url>
     <loc>https://paparadio.online/countries/portugal</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/countries/puerto-rico</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/countries/reunion</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -480,11 +490,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/countries/tanzania</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://paparadio.online/countries/thailand</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -557,6 +562,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/genres/1980s</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/genres/talk</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -574,18 +584,22 @@
     <image:image><image:loc>https://paparadio.online/images/scenes/jazz-radio.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/electronic</loc>
+    <loc>https://paparadio.online/genres/public-radio</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/80s</loc>
+    <loc>https://paparadio.online/genres/1990s</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://paparadio.online/images/scenes/80s-radio.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://paparadio.online/genres/hits</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/electronic</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -596,37 +610,7 @@
     <image:image><image:loc>https://paparadio.online/images/scenes/oldies-radio.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/90s</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://paparadio.online/genres/house</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/public-radio</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/classic-rock</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/entretenimiento</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/chillout</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/musica</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -636,12 +620,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/estacion</loc>
+    <loc>https://paparadio.online/genres/entretenimiento</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/pop-music</loc>
+    <loc>https://paparadio.online/genres/classic-rock</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -651,7 +635,22 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/ambient</loc>
+    <loc>https://paparadio.online/genres/musica</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/1970s</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/estacion</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/chillout</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -666,32 +665,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/techno</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://paparadio.online/genres/folk</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/classic-hits</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/alternative</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/local-news</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/70s</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -701,22 +675,32 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/latinoamerica</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://paparadio.online/genres/norteamerica</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/lounge</loc>
+    <loc>https://paparadio.online/genres/classic-hits</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/africa</loc>
+    <loc>https://paparadio.online/genres/latinoamerica</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/ambient</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/techno</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/alternative</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -726,12 +710,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/soul</loc>
+    <loc>https://paparadio.online/genres/local-news</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/christian</loc>
+    <loc>https://paparadio.online/genres/lounge</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -741,7 +725,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/genres/2000s</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/soul</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/genres/america</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/religious</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -751,7 +750,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/metal</loc>
+    <loc>https://paparadio.online/genres/christian</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/christmas-music</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -762,72 +766,7 @@
     <image:image><image:loc>https://paparadio.online/images/scenes/country-radio.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/information</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/deep-house</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/edm</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/culture</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/christmas-music</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/smooth-jazz</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/electro</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/rap</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/hiphop</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/disco</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/trance</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/funk</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/alternative-rock</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/sports</loc>
+    <loc>https://paparadio.online/genres/africa</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -837,12 +776,27 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/relax</loc>
+    <loc>https://paparadio.online/genres/disco</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/blues</loc>
+    <loc>https://paparadio.online/genres/akashvani</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/all-india-radio</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/rnb</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/information</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -853,12 +807,67 @@
     <image:image><image:loc>https://paparadio.online/images/scenes/christmas-radio.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/news-talk</loc>
+    <loc>https://paparadio.online/genres/metal</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/indie</loc>
+    <loc>https://paparadio.online/genres/1960s</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/deep-house</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/musica-en-espanol</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/retro</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/smooth-jazz</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/culture</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/funk</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/edm</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/trance</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/south-america</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/alternative-rock</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/islamic</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -869,17 +878,17 @@
     <image:image><image:loc>https://paparadio.online/images/scenes/reggae-radio.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/musica-en-espanol</loc>
+    <loc>https://paparadio.online/genres/indie</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/variety</loc>
+    <loc>https://paparadio.online/genres/news-talk</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/noticias</loc>
+    <loc>https://paparadio.online/genres/electro</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -889,17 +898,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/ciudad-de-mexico</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/retro</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/entertainment</loc>
+    <loc>https://paparadio.online/genres/regional</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -909,15 +908,24 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/2000s</loc>
+    <loc>https://paparadio.online/genres/arabic</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/chill</loc>
+    <loc>https://paparadio.online/genres/ciudad-de-mexico</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://paparadio.online/images/scenes/chill-radio.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/quran</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/blues</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://paparadio.online/genres/salsa</loc>
@@ -926,47 +934,17 @@
     <image:image><image:loc>https://paparadio.online/images/scenes/salsa-radio.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/local-radio</loc>
+    <loc>https://paparadio.online/genres/rap</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/mexico-city</loc>
+    <loc>https://paparadio.online/genres/noticias</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/religious</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/rnb</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/drum-and-bass</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/60s</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/regional</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/gospel</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/80-s</loc>
+    <loc>https://paparadio.online/genres/islam</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -976,12 +954,27 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/r-and-b</loc>
+    <loc>https://paparadio.online/genres/local-radio</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/world-music</loc>
+    <loc>https://paparadio.online/genres/variety</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/mexico-city</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/musica-regional</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/relax</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -989,6 +982,32 @@
     <loc>https://paparadio.online/genres/usa</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/drum-and-bass</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/entertainment</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/regional-radio</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/regional-mexican</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/chill</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://paparadio.online/images/scenes/chill-radio.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://paparadio.online/genres/valle-de-mexico</loc>
@@ -1001,7 +1020,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/arabic</loc>
+    <loc>https://paparadio.online/genres/gospel</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1011,17 +1030,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/musica-pop</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/downtempo</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/top-hits</loc>
+    <loc>https://paparadio.online/genres/sports</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1031,92 +1040,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/community-radio</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/musica-regional</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/south-america</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/eclectic</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/latin</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/latino</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/90-s</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/urban</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/eurodance</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/pop-dance</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/regional-radio</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/1980s</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/80er</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/religion</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/top40</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/islamic</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/classic</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/regional-mexicana</loc>
+    <loc>https://paparadio.online/genres/world-music</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1126,12 +1050,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/regional-mexican</loc>
+    <loc>https://paparadio.online/genres/pop-dance</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/indie-rock</loc>
+    <loc>https://paparadio.online/genres/top-hits</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1141,52 +1065,27 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/quran</loc>
+    <loc>https://paparadio.online/genres/latin</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/schlager</loc>
+    <loc>https://paparadio.online/genres/downtempo</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/soft-rock</loc>
+    <loc>https://paparadio.online/genres/eurodance</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/charts</loc>
+    <loc>https://paparadio.online/genres/eclectic</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/musica-romantica</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/waynesboro</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/latin-pop</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/electronica</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/islam</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/united-states</loc>
+    <loc>https://paparadio.online/genres/community-radio</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1196,7 +1095,22 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/00s</loc>
+    <loc>https://paparadio.online/genres/latino</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/pop-music</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/united-states</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/musica-romantica</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1206,12 +1120,32 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/genres/schlager</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/classic</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/regional-music</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/urban</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/genres/clasicos</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/experimental</loc>
+    <loc>https://paparadio.online/genres/electronica</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1221,12 +1155,27 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/international</loc>
+    <loc>https://paparadio.online/genres/indie-rock</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/cumbia</loc>
+    <loc>https://paparadio.online/genres/central-america</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/charts</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/brazil</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/soft-rock</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1236,87 +1185,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/radio-online</loc>
+    <loc>https://paparadio.online/genres/international</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/tech-house</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/punk</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/electronic-dance-music</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/local-music</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/politics</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/online-only</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/catholic</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/classical-music</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/comedy</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/middle-east</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/tropical</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/california</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/romantic</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/musica-del-recuerdo</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/relaxing</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/internet-radio</loc>
+    <loc>https://paparadio.online/genres/grupera</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1327,22 +1201,112 @@
     <image:image><image:loc>https://paparadio.online/images/scenes/party-radio.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://paparadio.online/genres/waynesboro</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/musica-del-recuerdo</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/latin-pop</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/punk</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/comedy</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/baladas-en-espanol</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/electronic-dance-music</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/radio-online</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/romantic</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/tech-house</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/classical-music</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/love-songs</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/middle-east</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/online-only</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/cumbia</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/experimental</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/non-commercial</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/local-music</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/rest-europe</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/genres/african-music</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/regional-music</loc>
+    <loc>https://paparadio.online/genres/tropical</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/various</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/70-s</loc>
+    <loc>https://paparadio.online/genres/politics</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1352,7 +1316,117 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/genres/india</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/mix</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/musica-en-ingles</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/internet-radio</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/genres/mediaset</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/banda</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/2010s</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/musica-variada</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/classics</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/popular</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/catholic</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/juvenil</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/california</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/baladas</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/1950s</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/holiday</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/weihnachten</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/iheart-radio</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/various</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/bachata</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/musica-y-noticias</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/grupo-acir</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/iheart</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1363,12 +1437,12 @@
     <image:image><image:loc>https://paparadio.online/images/scenes/lofi-radio.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/iheart-radio</loc>
+    <loc>https://paparadio.online/genres/piano</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/mix</loc>
+    <loc>https://paparadio.online/genres/old-time-radio</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1378,12 +1452,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/baladas-en-espanol</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/non-commercial</loc>
+    <loc>https://paparadio.online/genres/programas-en-vivo</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1393,82 +1462,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://paparadio.online/genres/contemporary-hits</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/noticias-locales</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://paparadio.online/genres/dj-sets</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/love-songs</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/grupera</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/popular</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/talk-radio</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/iheart</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/90er</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/classics</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/musica-en-ingles</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/hardcore</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/progressive-rock</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/traffic</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/ghana</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/anime</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/sleep</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/grupo-acir</loc>
+    <loc>https://paparadio.online/genres/grupero</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1488,82 +1497,27 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/sport</loc>
+    <loc>https://paparadio.online/genres/radio-hablada</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/smooth</loc>
+    <loc>https://paparadio.online/genres/traffic</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/eastern-europe</loc>
+    <loc>https://paparadio.online/genres/relaxing</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/india</loc>
+    <loc>https://paparadio.online/genres/vallenato</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/dance-music</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/acir</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/piano</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/old-time-radio</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/musica-variada</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/jpop</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/progressive</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/latin-music</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/banda</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/rest-europe</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/far-east</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/70er</loc>
+    <loc>https://paparadio.online/genres/pop-en-ingles</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1573,102 +1527,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/1970s</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/sertanejo</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/hot-adult-contemporary</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/manele</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/dancehall</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/hardstyle</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/noticias-locales</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/spain</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/central-america</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/community</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/holiday</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/trap</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/radio-hablada</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/grupero</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/2010s</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/juvenil</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/musica-y-noticias</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://paparadio.online/genres/dj-mixes</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/misc</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://paparadio.online/genres/club-dance</loc>
+    <loc>https://paparadio.online/genres/acir</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1678,12 +1542,67 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/education</loc>
+    <loc>https://paparadio.online/genres/jpop</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/baladas</loc>
+    <loc>https://paparadio.online/genres/spain</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/hindi</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/smooth</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/meditation</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/sertanejo</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/progressive</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/trap</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/minimal</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/dub</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/children</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/progressive-rock</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/pop-en-espanol-e-ingles</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1693,27 +1612,57 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/london</loc>
+    <loc>https://paparadio.online/genres/sleep</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/weihnachten</loc>
+    <loc>https://paparadio.online/genres/sport</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/blues-rock</loc>
+    <loc>https://paparadio.online/genres/talk-radio</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/electro-house</loc>
+    <loc>https://paparadio.online/genres/dance-music</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://paparadio.online/genres/klassik</loc>
+    <loc>https://paparadio.online/genres/colombia</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/lounge-music</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/hardstyle</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/far-east</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/hardcore</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/kids</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://paparadio.online/genres/kenya</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
